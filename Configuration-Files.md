@@ -6,7 +6,7 @@
 </div>
 
 <div class="confluence-information-macro confluence-information-macro-information">
-
+For Release 4.0, see [v.40](https://wiki.dlib.indiana.edu/pages/viewpage.action?pageId=523862675).
 Note
 
 <div class="confluence-information-macro-body">

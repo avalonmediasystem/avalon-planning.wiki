@@ -1,3 +1,3 @@
 jgfhjhghjk
 
-[test link](wiki/home)
+[test link](home)

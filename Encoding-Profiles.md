@@ -1,13 +1,3 @@
----
-title: "Encoding Profiles"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Encoding-Profiles
-summary:
----
 
 This page outlines a history of ffmpeg encoding profiles in Avalon core, created through testing audiovisual quality, streaming quality in various bandwidths, and ffmpeg options. Version refers to the version of the ffmpeg commands, no Avalon version.
 

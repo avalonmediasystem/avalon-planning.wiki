@@ -1,13 +1,3 @@
----
-title: "Vagrant Virtual Machine Image Installation Instructions (VirtualBox only)"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Vagrant-Virtual-Machine-Image-Installation-Instructions-VirtualBox-only-
-summary:
----
 
 <div class="confluence-information-macro confluence-information-macro-warning">
 

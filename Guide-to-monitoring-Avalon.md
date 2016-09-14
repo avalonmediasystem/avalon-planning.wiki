@@ -1,13 +1,3 @@
----
-title: "Guide to monitoring Avalon"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Guide-to-monitoring-Avalon
-summary:
----
 
 <div class="confluence-information-macro confluence-information-macro-note">
 

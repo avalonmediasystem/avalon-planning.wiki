@@ -1,13 +1,3 @@
----
-title: "Bibliographic Import Configuration"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Bibliographic-Import-Configuration
-summary:
----
 
 Avalon can be configured to import descriptive metadata from an external source (such as an OPAC) via [SRU](http://www.loc.gov/standards/sru/) or [Z39.50](http://www.loc.gov/z3950/agency/).
 

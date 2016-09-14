@@ -1,13 +1,3 @@
----
-title: "Developer Documentation"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Developer-Documentation
-summary:
----
 
 ## Getting started
 

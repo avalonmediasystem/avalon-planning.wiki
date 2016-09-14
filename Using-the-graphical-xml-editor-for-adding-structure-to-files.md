@@ -1,13 +1,3 @@
----
-title: "Using the graphical xml editor for adding structure to files"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Using-the-graphical-xml-editor-for-adding-structure-to-files
-summary:
----
 
 In Avalon 4.0 you have the ability to add navigational structure to any file. This can be done by writing raw XML or by using the graphical XML editor. Examples are provided below and you can also refer to [avalon_structure.xsd](attachments/520425226/520585813.xsd) schema for detailed specifications.
 

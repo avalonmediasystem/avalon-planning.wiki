@@ -1,13 +1,3 @@
----
-title: "Setting Up Avalon with Adobe Media Server"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Setting-Up-Avalon-with-Adobe-Media-Server
-summary:
----
 
 <div class="confluence-information-macro confluence-information-macro-information">
 

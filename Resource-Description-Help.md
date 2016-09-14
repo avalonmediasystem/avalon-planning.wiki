@@ -1,13 +1,3 @@
----
-title: "Resource Description Help"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Resource-Description-Help
-summary:
----
 
 *   **Bibliographic ID**  
 

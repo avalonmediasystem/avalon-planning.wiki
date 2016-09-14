@@ -1,13 +1,3 @@
----
-title: "Master File Management"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Master-File-Management
-summary:
----
 
 Avalon has the ability to perform minimal management of master files after it has successfully processed them.  There are three management strategies: move, delete, or do nothing.
 

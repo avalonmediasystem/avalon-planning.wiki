@@ -1,13 +1,3 @@
----
-title: "Customize Avalon Homepage"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Customize-Avalon-Homepage
-summary:
----
 
 What you see as the home page is separated into several *.html.erb files:
 

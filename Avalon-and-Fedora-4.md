@@ -1,13 +1,3 @@
----
-title: "Avalon and Fedora 4"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Avalon-and-Fedora-4
-summary:
----
 
 **Fedora/Hydra Stack**
 

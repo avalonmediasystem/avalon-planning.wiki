@@ -1,13 +1,3 @@
----
-title: "Upgrading Avalon"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Upgrading-Avalon
-summary:
----
 
 ## [Upgrading Avalon 1.0 to Avalon 2.0](Upgrading-Avalon-1.0-to-Avalon-2.0)
 

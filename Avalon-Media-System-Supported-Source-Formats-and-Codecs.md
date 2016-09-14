@@ -1,13 +1,3 @@
----
-title: "Avalon Media System Supported Source Formats and Codecs"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Avalon-Media-System-Supported-Source-Formats-and-Codecs
-summary:
----
 
 Avalon Media System uses FFmpeg which supports many common and uncommon source formats and codecs that can be ingested and transcoded to the kind of video or audio file that you want.*
 

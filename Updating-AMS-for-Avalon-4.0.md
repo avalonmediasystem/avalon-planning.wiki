@@ -1,13 +1,3 @@
----
-title: "Updating AMS for Avalon 4.0"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Updating-AMS-for-Avalon-4.0
-summary:
----
 
 Avalon 4.0 includes a small change to the authorization check done by the streaming server requiring updates to two files.  Backup your system before attempting this update.
 

@@ -1,13 +1,3 @@
----
-title: "Install Sample Content Using Avalon"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Install-Sample-Content-Using-Avalon
-summary:
----
 
 To help with testing the system, a batch of example content is available. Depending on the speed of your Avalon installation it will take between four and six hours to process completely. Download the [current package](http://www.avalonmediasystem.org/downloads/DemoFixturesBatch.tar.gz) to begin.
 

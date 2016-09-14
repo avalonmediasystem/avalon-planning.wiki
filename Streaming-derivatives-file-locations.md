@@ -1,13 +1,3 @@
----
-title: "Streaming derivatives file locations"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Streaming-derivatives-file-locations
-summary:
----
 
 Avalon R4 uses a new approach to storing the file locations of streaming derivatives. Administrators should modify their `avalon.yml` configuration to point to the absolute path of the folder that will be used to store Avalon derivatives (see below). In almost all circumstances, the path will exactly match the `org.opencastproject.streaming.directory` in Matterhorn’s `config.properties` file.
 

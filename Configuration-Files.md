@@ -1,13 +1,3 @@
----
-title: "Configuration Files"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Configuration-Files
-summary:
----
 
 <div class="confluence-information-macro confluence-information-macro-information">
 

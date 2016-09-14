@@ -1,13 +1,3 @@
----
-title: "ActiveEncode"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: ActiveEncode
-summary:
----
 
 # ActiveEncode
 

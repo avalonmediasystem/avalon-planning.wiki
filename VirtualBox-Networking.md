@@ -1,13 +1,3 @@
----
-title: "VirtualBox Networking"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: VirtualBox-Networking
-summary:
----
 
 VirtualBox networking can be hard to work with if you need your VM to access the Internet _and_ be reachable from the host. If you can't use bridged networking (which we can't at NU), you need to set up two separate network interfaces.
 

@@ -1,13 +1,3 @@
----
-title: "System Overview"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: System-Overview
-summary:
----
 
 A simplified overview of the Avalon workflow
 

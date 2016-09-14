@@ -1,13 +1,3 @@
----
-title: "System Requirements"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: System-Requirements
-summary:
----
 
 <div class="confluence-information-macro confluence-information-macro-information">
 

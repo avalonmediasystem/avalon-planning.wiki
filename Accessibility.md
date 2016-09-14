@@ -1,13 +1,3 @@
----
-title: "Accessibility"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Accessibility
-summary:
----
 
 A goal of the 3.3 release was to get an accessibility assessment conducted of Avalon, in preparation for improving accessibility to an acceptable level. The initial evaluation, conducted by expert accessibility teams at IU on IU's production Avalon instance, was received on February 26, 2015–documents attached to this page.
 

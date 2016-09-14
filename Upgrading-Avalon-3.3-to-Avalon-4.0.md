@@ -1,13 +1,3 @@
----
-title: "Upgrading Avalon 3.3 to Avalon 4.0"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Upgrading-Avalon-3.3-to-Avalon-4.0
-summary:
----
 
 Preparing for the Upgrade 
 

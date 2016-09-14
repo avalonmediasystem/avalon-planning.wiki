@@ -1,13 +1,3 @@
----
-title: "Avalon Media System"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Avalon-Media-System
-summary:
----
 
 _{% include image.html file="516358191.png" alt="" %}  
 _

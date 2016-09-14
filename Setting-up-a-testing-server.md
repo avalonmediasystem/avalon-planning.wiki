@@ -1,13 +1,3 @@
----
-title: "Setting up a testing server"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Setting-up-a-testing-server
-summary:
----
 
 <div class="confluence-information-macro confluence-information-macro-warning">
 

@@ -1,13 +1,3 @@
----
-title: "What's New in Avalon 3.2"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: What-s-New-in-Avalon-3.2
-summary:
----
 
 Release 3.2 of Avalon brings several new features. Learn about these and how to use or configure them below.
 

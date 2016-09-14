@@ -1,13 +1,3 @@
----
-title: "Using Playlists"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Using-Playlists
-summary:
----
 
 _Playlist -_ A collection of Playlist Items
 

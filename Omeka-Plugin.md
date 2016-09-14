@@ -1,13 +1,3 @@
----
-title: "Omeka Plugin"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Omeka-Plugin
-summary:
----
 
 Will Cowan has written an [Omeka](http://omeka.org/) plugin to simplify the process of embedding Avalon videos in an Omeka collections site. The attached zip file, [Avalon Video.zip](attachments/518389870/518455326.zip), contains instruction on configuration and use. Embedding is done by pasting Avalon section permalinks into an Omeka field. No configuration of Avalon is necessary–the plugin is installed in Omeka.
 

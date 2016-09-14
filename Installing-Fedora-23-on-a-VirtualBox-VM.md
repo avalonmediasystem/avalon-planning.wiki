@@ -1,13 +1,3 @@
----
-title: "Installing Fedora 23 on a VirtualBox VM"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Installing-Fedora-23-on-a-VirtualBox-VM
-summary:
----
 
 ### Gather what you need
 

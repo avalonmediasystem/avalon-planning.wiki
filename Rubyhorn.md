@@ -1,13 +1,3 @@
----
-title: "Rubyhorn"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Rubyhorn
-summary:
----
 
 Rubyhorn is a ruby library for accessing Matterhorn via its REST API.
 

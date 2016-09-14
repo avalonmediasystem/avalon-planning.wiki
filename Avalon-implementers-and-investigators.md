@@ -1,13 +1,3 @@
----
-title: "Avalon implementers and investigators"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Avalon-implementers-and-investigators
-summary:
----
 
 This information is based on Mark's Avalon interest survey conducted in August 2014 (sent to [avalon-discuss-l@list.indiana.edu](mailto:avalon-discuss-l@list.indiana.edu), [avalon-l@list.indiana.edu](mailto:avalon-l@list.indiana.edu), [hydra-tech@googlegroups.com](mailto:hydra-tech@googlegroups.com), [hydra-tech@googlegroups.com](mailto:hydra-tech@googlegroups.com), [hydra-partners@googlegroups.com](mailto:hydra-partners@googlegroups.com).) This page will continue to be updated with new information we receive.
 

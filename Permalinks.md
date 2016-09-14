@@ -1,13 +1,3 @@
----
-title: "Permalinks"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Permalinks
-summary:
----
 
 In release 3, Avalon introduced hooks to allow institutions to define permalinks (e.g., using a Handle server, DOI, or other durable link generating system) to resources. These links show up on the item/preview page in the _**Share this resource**_ tab.
 

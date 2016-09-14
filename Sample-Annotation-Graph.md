@@ -1,13 +1,3 @@
----
-title: "Sample Annotation Graph"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Sample-Annotation-Graph
-summary:
----
 
 [See Fig 5.1.2](http://www.openannotation.org/spec/core/publishing.html#Graphs)
 

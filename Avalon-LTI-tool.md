@@ -1,13 +1,3 @@
----
-title: "Avalon LTI tool"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Avalon-LTI-tool
-summary:
----
 
 # Avalon as a LTI tool in a LMS
 

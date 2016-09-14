@@ -1,13 +1,3 @@
----
-title: "Github repositories"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Github-repositories
-summary:
----
 
 This is a list of all repositories hosted on Github for the [Avalon Media System](https://github.com/avalonmediasystem/). **Bolded repositories require a README.md**
 

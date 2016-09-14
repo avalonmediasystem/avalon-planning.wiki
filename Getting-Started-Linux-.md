@@ -1,13 +1,3 @@
----
-title: "Getting Started (Linux)"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Getting-Started-Linux-
-summary:
----
 
 These are the instructions to get Avalon up and running on a **clean RHEL machine**. Your mileage may vary for other Linux distributions.
 

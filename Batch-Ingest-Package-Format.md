@@ -1,13 +1,3 @@
----
-title: "Batch Ingest Package Format"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Batch-Ingest-Package-Format
-summary:
----
 
 <div class="confluence-information-macro confluence-information-macro-information">
 

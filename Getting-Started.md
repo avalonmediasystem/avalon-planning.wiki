@@ -1,13 +1,3 @@
----
-title: "Getting Started"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Getting-Started
-summary:
----
 
 ### Instructions for setting up a development environment
 

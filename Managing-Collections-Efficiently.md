@@ -1,13 +1,3 @@
----
-title: "Managing Collections Efficiently"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Managing-Collections-Efficiently
-summary:
----
 
 Avalon is still under development, so it does not have all the features needed to make every use case efficient. This document provides some workarounds to help make common activities more efficient. 
 

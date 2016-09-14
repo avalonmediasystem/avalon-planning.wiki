@@ -1,13 +1,3 @@
----
-title: "Install Adobe Media Server"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Install-Adobe-Media-Server
-summary:
----
 
 <div class="confluence-information-macro confluence-information-macro-note">
 

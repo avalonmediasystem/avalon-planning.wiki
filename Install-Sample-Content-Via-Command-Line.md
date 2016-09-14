@@ -1,13 +1,3 @@
----
-title: "Install Sample Content Via Command Line"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Install-Sample-Content-Via-Command-Line
-summary:
----
 
 <div class="confluence-information-macro confluence-information-macro-information">
 

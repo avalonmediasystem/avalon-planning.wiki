@@ -1,13 +1,3 @@
----
-title: "Avalon Accessibility"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Avalon-Accessibility
-summary:
----
 
 # General Accessibility
 

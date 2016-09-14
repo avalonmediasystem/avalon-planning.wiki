@@ -1,13 +1,3 @@
----
-title: "Components"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Components
-summary:
----
 
 # Avalon
 

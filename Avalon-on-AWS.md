@@ -1,13 +1,3 @@
----
-title: "Avalon on AWS"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Avalon-on-AWS
-summary:
----
 
 Phase 1: simple Avalon deployment, each component on one EC2 instance.
 

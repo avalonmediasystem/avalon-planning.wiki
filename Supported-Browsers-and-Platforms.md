@@ -1,13 +1,3 @@
----
-title: "Supported Browsers and Platforms"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Supported-Browsers-and-Platforms
-summary:
----
 
 ## Supported Browsers
 

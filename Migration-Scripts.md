@@ -1,13 +1,3 @@
----
-title: "Migration Scripts"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Migration-Scripts
-summary:
----
 
 General information on how the migration works and testing specific portions.
 

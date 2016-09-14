@@ -1,13 +1,3 @@
----
-title: "Cleanly delete a Media Object"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Cleanly-delete-a-Media-Object
-summary:
----
 
 If you've had a batch that's gone wrong, this is how you would delete a list of pids via text file.
 

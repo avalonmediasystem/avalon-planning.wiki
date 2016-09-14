@@ -1,13 +1,3 @@
----
-title: "Maintaining Matterhorn Disk Space"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Maintaining-Matterhorn-Disk-Space
-summary:
----
 
 Users running Avalon Media System for some length of time might notice an increase in the disk space that Matterhorn consumes. Matterhorn is the transcoding workflow engine used by Avalon. The loss of disk space is a result of Matterhorn holding onto temporary workflow artifacts indefinitely even when they are no longer needed. This is especially true for Avalon versions through 3.2\. In release 3.3, changes were made to reduce this problem.
 

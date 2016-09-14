@@ -1,13 +1,3 @@
----
-title: "Setup a server for Hydra 10 development"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Setup-a-server-for-Hydra-10-development
-summary:
----
 
 ## Environment setup
 

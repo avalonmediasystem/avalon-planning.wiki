@@ -1,13 +1,3 @@
----
-title: "VM Image Installation Instructions (portable)"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: VM-Image-Installation-Instructions-portable-
-summary:
----
 
 <div class="confluence-information-macro confluence-information-macro-note">
 

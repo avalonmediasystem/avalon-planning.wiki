@@ -1,13 +1,3 @@
----
-title: "Delivering Avalon Content through a Learning Management System (LMS)"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Delivering-Avalon-Content-through-a-Learning-Management-System-LMS-
-summary:
----
 
 <div class="confluence-information-macro confluence-information-macro-information">
 

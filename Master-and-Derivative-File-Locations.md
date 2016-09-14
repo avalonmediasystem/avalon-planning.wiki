@@ -1,13 +1,3 @@
----
-title: "Master and Derivative File Locations"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Master-and-Derivative-File-Locations
-summary:
----
 
 In release 3, Avalon introduced a mechanism for tracking the absolute locations of master/mezzanine and derivative files. The URLs it generates are not necessarily actionable, but are designed to give an administrator the ability to locate a particular file unambiguously. Avalon takes its best guess at how to build sensible URLs, but can be configured for better specificity and other modes of access.
 

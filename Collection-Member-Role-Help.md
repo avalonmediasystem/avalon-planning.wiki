@@ -1,13 +1,3 @@
----
-title: "Collection Member Role Help"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Collection-Member-Role-Help
-summary:
----
 
 *   **Manager**  
 

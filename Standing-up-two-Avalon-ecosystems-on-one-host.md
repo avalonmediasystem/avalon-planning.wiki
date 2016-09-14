@@ -1,13 +1,3 @@
----
-title: "Standing up two Avalon ecosystems on one host"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Standing-up-two-Avalon-ecosystems-on-one-host
-summary:
----
 
 This is our experience in standing up another Avalon system on the same host to do red black deployment.
 

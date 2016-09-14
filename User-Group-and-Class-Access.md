@@ -1,13 +1,3 @@
----
-title: "User, Group and Class Access"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: User-Group-and-Class-Access
-summary:
----
 
 *   **User**
     *   Grant a specific user access to an item or collection.

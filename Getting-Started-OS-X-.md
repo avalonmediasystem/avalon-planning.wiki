@@ -1,13 +1,3 @@
----
-title: "Getting Started (OS X)"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Getting-Started-OS-X-
-summary:
----
 
 These are the instructions to get Avalon up and running on a **clean OSX machine**. You may already have some of these tools.
 

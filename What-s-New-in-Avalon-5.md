@@ -1,13 +1,3 @@
----
-title: "What's New in Avalon 5"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: What-s-New-in-Avalon-5
-summary:
----
 
 Release 5.0 of Avalon brings several new features. Learn about these and how to use or configure them below.
 

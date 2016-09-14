@@ -1,13 +1,3 @@
----
-title: "Reprocess an already ingested file"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Reprocess-an-already-ingested-file
-summary:
----
 
 <div class="confluence-information-macro confluence-information-macro-information">
 

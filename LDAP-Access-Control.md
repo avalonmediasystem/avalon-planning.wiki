@@ -1,13 +1,3 @@
----
-title: "LDAP Access Control"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: LDAP-Access-Control
-summary:
----
 
 As of the 3.1 release, Avalon can be configured to grant item view access to members of LDAP groups.
 

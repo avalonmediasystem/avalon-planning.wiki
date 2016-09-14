@@ -1,13 +1,3 @@
----
-title: "Managing Controlled Vocabularies"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Managing-Controlled-Vocabularies
-summary:
----
 
 # The controlled vocabularies for Units, Bibliographic Indentifer Types, and Note Types are stored in a [YAML](http://en.wikipedia.org/wiki/YAML) file located in avalon/config/controlled_vocabulary.yml. This file is loaded every time it is needed and is never cached. Therefore, the file can be changed without restarting Avalon.
 

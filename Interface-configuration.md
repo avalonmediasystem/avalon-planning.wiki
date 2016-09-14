@@ -1,13 +1,3 @@
----
-title: "Interface configuration"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Interface-configuration
-summary:
----
 
 # Labeling conventions
 

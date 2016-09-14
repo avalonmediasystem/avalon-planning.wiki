@@ -1,13 +1,3 @@
----
-title: "Restart Delayed Job"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Restart-Delayed-Job
-summary:
----
 
 When Delayed Job starts hogging too much of the CPU and memory and load average goes up.
 

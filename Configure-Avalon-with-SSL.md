@@ -1,13 +1,3 @@
----
-title: "Configure Avalon with SSL"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Configure-Avalon-with-SSL
-summary:
----
 
 These instructions provide an example configuration for running the Avalon rails application over SSL.
 

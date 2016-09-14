@@ -1,13 +1,3 @@
----
-title: "Optimizing Matterhorn System Resources"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Optimizing-Matterhorn-System-Resources
-summary:
----
 
 Avalon provides functionality for ingesting and transcoding large batches of digital materials. This ingest process requires significant system resources.
 

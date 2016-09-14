@@ -1,13 +1,3 @@
----
-title: "Metadata standards"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Metadata-standards
-summary:
----
 
 ## Overview
 

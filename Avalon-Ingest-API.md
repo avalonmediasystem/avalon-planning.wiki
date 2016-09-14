@@ -1,13 +1,3 @@
----
-title: "Avalon Ingest API"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Avalon-Ingest-API
-summary:
----
 
 ###### A lightweight API for indexing metadata and links to existing derivatives into Avalon.  
 

@@ -1,13 +1,3 @@
----
-title: "Upgrading Avalon 2.0 to Avalon 3.0"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Upgrading-Avalon-2.0-to-Avalon-3.0
-summary:
----
 
 ## Preparing for the Upgrade
 

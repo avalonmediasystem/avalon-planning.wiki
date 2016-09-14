@@ -1,13 +1,3 @@
----
-title: "Upgrading Avalon 4.x to Avalon 5.x"
-lang: en
-layout: page
-keywords: LoopBack
-tags:
-sidebar: lb2_sidebar
-permalink: Upgrading-Avalon-4.x-to-Avalon-5.x
-summary:
----
 
 See [What's New in Avalon 5](What-s-New-in-Avalon-5) for more details.
 

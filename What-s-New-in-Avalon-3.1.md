@@ -1,3 +1,6 @@
+## Things are going insane!!
+
+Release 3.1 is incredible!!!
 
 Release 3.1 of Avalon brings several new features. Learn about these and how to use or configure them below.
 

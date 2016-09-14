@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Guide-to-monitoring-Avalon.html
+permalink: Guide-to-monitoring-Avalon
 summary:
 ---
 

@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Managing-Controlled-Vocabularies.html
+permalink: Managing-Controlled-Vocabularies
 summary:
 ---
 

@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Configuration-Files.html
+permalink: Configuration-Files
 summary:
 ---
 
@@ -21,7 +21,7 @@ Note
 
 <div class="confluence-information-macro-body">
 
-Changes to configuration files often require restarting avalon to take affect. They also require that Delayed Job to be restarted ([Restart Delayed Job](/doc/en/lb2/Restart-Delayed-Job.html)).
+Changes to configuration files often require restarting avalon to take affect. They also require that Delayed Job to be restarted ([Restart Delayed Job](Restart-Delayed-Job)).
 
 </div>
 
@@ -82,8 +82,8 @@ Changes to configuration files often require restarting avalon to take affect. T
     <tr>
       <td>Notes</td>
       <td>
-        <p><a href="/doc/en/lb2/Master-File-Management.html">Master File Management</a> explains available strategies for how avalon can handle master files after they have been processed.<span style="font-size: 14.0px;line-height: 1.4285715;">&nbsp;</span></p>
-        <p><span style="font-size: 14.0px;line-height: 1.4285715;"><a href="/doc/en/lb2/Bibliographic-Import-Configuration.html">Bibliographic Import Configuration</a> explains how to configure Avalon to import metadata from an external source such as an OPAC.</span></p>
+        <p><a href="Master-File-Management">Master File Management</a> explains available strategies for how avalon can handle master files after they have been processed.<span style="font-size: 14.0px;line-height: 1.4285715;">&nbsp;</span></p>
+        <p><span style="font-size: 14.0px;line-height: 1.4285715;"><a href="Bibliographic-Import-Configuration">Bibliographic Import Configuration</a> explains how to configure Avalon to import metadata from an external source such as an OPAC.</span></p>
       </td>
     </tr>
     <tr>
@@ -109,7 +109,7 @@ Changes to configuration files often require restarting avalon to take affect. T
     <tr>
       <td>Notes</td>
       <td>See <a class="external-link" href="http://guides.rubyonrails.org/getting_started.html#configuring-a-database" rel="nofollow">Configuring a Database</a> in the Ruby on Rails Getting Started Guide for more options. Changing the database adapter will
-        require updating Gemfile to require the correct adapter. <a href="/doc/en/lb2/Manual-Installation-Instructions.html#ManualInstallationInstructions-mysql2">Here</a> are the instructions for installing the mysql adapter called mysql2.</td>
+        require updating Gemfile to require the correct adapter. <a href="Manual-Installation-Instructions#ManualInstallationInstructions-mysql2">Here</a> are the instructions for installing the mysql adapter called mysql2.</td>
     </tr>
     <tr>
       <td colspan="2">&nbsp;</td>
@@ -204,7 +204,7 @@ Changes to configuration files often require restarting avalon to take affect. T
 
 ### config/controlled_vocabulary.yml
 
-See [Managing Controlled Vocabularies](/doc/en/lb2/Managing-Controlled-Vocabularies.html).
+See [Managing Controlled Vocabularies](Managing-Controlled-Vocabularies).
 
 ### config/secrets.yml
 

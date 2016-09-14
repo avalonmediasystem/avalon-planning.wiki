@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Configure-Avalon-with-SSL.html
+permalink: Configure-Avalon-with-SSL
 summary:
 ---
 

@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Installing-Fedora-23-on-a-VirtualBox-VM.html
+permalink: Installing-Fedora-23-on-a-VirtualBox-VM
 summary:
 ---
 

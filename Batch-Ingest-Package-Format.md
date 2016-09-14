@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Batch-Ingest-Package-Format.html
+permalink: Batch-Ingest-Package-Format
 summary:
 ---
 
@@ -495,7 +495,7 @@ The Batch Ingest Package can include XML structure files. One structure XML file
 
 If the manifest lists a file named test.mp4, it will look for a structure file named test.mp4.structure.xml - you can edit the xml later via the user interface "Structure" tab in Avalon. 
 
-For more information about structure files (schema expectations and examples), see [Using the graphical xml editor for adding structure to files](/doc/en/lb2/Using-the-graphical-xml-editor-for-adding-structure-to-files.html). 
+For more information about structure files (schema expectations and examples), see [Using the graphical xml editor for adding structure to files](Using-the-graphical-xml-editor-for-adding-structure-to-files). 
 
 ### Adding caption files via batch
 

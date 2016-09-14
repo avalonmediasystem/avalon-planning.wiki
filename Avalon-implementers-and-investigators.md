@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Avalon-implementers-and-investigators.html
+permalink: Avalon-implementers-and-investigators
 summary:
 ---
 

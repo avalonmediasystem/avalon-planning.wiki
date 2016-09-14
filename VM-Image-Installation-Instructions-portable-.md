@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/VM-Image-Installation-Instructions-portable-.html
+permalink: VM-Image-Installation-Instructions-portable-
 summary:
 ---
 
@@ -61,7 +61,7 @@ Each virtualization product has different methods for using a VM appliance.  Th
         *   Make sure the "Attached to" field is set to "Bridged Adapter"
         *   Press "OK"
     *   Press "Start" icon to boot the VM
-*   VirtualBox has networking quirks that require special configuration to make Avalon work in NAT mode. Please see [VirtualBox Networking](/doc/en/lb2/VirtualBox-Networking.html) for details.
+*   VirtualBox has networking quirks that require special configuration to make Avalon work in NAT mode. Please see [VirtualBox Networking](VirtualBox-Networking) for details.
 
 <div class="confluence-information-macro confluence-information-macro-note">
 
@@ -301,11 +301,11 @@ If the URL that was displayed on the reboot screen doesn't work, the IP of the V
 
 </div>
 
-After you have connected to the VM via a web browser, Avalon VM can be used like any other Avalon installation. The [Avalon Collections Guide](/doc/en/lb2/Avalon-Collections-Guide.html) contains information for using Avalon.  The Avalon user created during the first boot process will be able to manage both collections and groups. You can create new collections and add items. Additional features can be configured using [feature specific documentation](/doc/en/lb2/Technical-Documentation.html#TechnicalDocumentation-ConfiguringAvalon).
+After you have connected to the VM via a web browser, Avalon VM can be used like any other Avalon installation. The [Avalon Collections Guide](Avalon-Collections-Guide.html) contains information for using Avalon.  The Avalon user created during the first boot process will be able to manage both collections and groups. You can create new collections and add items. Additional features can be configured using [feature specific documentation](/doc/en/lb2/Technical-Documentation#TechnicalDocumentation-ConfiguringAvalon).
 
 # 6\. Installing Sample Content (Optional)
 
-Instructions for installing three items of [sample content](/doc/en/lb2/Install-Sample-Content-Via-Command-Line.html) are available for your convenience.
+Instructions for installing three items of [sample content](Install-Sample-Content-Via-Command-Line) are available for your convenience.
 
 # 7\. Building your own OVA file
 

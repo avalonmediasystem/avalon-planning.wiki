@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Avalon-on-AWS.html
+permalink: Avalon-on-AWS
 summary:
 ---
 
@@ -32,17 +32,17 @@ Create new RDS instance with MySql engine
 
 ## Matterhorn
 
-Regular install [Manual Installation Instructions#Matterhorn](/doc/en/lb2/Manual-Installation-Instructions.html#ManualInstallationInstructions-Matterhorn)
+Regular install [Manual Installation Instructions#Matterhorn](Manual-Installation-Instructions#ManualInstallationInstructions-Matterhorn)
 
 ## Fedora
 
-Install Tomcat 7.0.70 [Setup a server for Hydra 10 development#InstallFedora4.5.1](/doc/en/lb2/Setup-a-server-for-Hydra-10-development.html#SetupaserverforHydra10development-InstallFedora4.5.1)
+Install Tomcat 7.0.70 [Setup a server for Hydra 10 development#InstallFedora4.5.1](Setup-a-server-for-Hydra-10-development#SetupaserverforHydra10development-InstallFedora4.5.1)
 
 Create Fedora db on Amazon RDS instance
 
 Create fcrepo user and grant access to Fedora db
 
-Install Fedora on existing Tomcat [Fedora (standalone)](/doc/en/lb2/Fedora-standalone-.html) (change JDBC url to Amazon RDS MySQL)
+Install Fedora on existing Tomcat [Fedora (standalone)](Fedora-standalone-) (change JDBC url to Amazon RDS MySQL)
 
 ## Solr
 

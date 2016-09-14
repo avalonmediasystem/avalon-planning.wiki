@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/What-s-New-in-Avalon-4.0.html
+permalink: What-s-New-in-Avalon-4.0
 summary:
 ---
 
@@ -28,7 +28,7 @@ Release 4.0 of Avalon brings several new features. Learn about these and how to 
 ## Avalon Transcoding API - Active Encode
 
 *   Dependency Simplification - Create a transcoding API to support use of alternative transcoding engines
-*   [More details about Avalon's use of ActiveEncode](/doc/en/lb2/ActiveEncode.html)
+*   [More details about Avalon's use of ActiveEncode](ActiveEncode)
 
 ## Wowza Support
 
@@ -73,6 +73,6 @@ Release 4.0 of Avalon brings several new features. Learn about these and how to 
 ## Streaming file locations
 
 *   Avalon now provides more flexibility regarding the file locations of streaming derivatives
-*   [More details about the changes to streaming derivative file locations](/doc/en/lb2/Streaming-derivatives-file-locations.html)
+*   [More details about the changes to streaming derivative file locations](Streaming-derivatives-file-locations)
 
-Users of Avalon 3 can take advantage of these new features by [Upgrading to Avalon 4.0](/doc/en/lb2/Upgrading-Avalon-3.3-to-Avalon-4.0.html).
+Users of Avalon 3 can take advantage of these new features by [Upgrading to Avalon 4.0](Upgrading-Avalon-3.3-to-Avalon-4.0).

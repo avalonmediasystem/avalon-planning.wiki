@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Vagrant-Virtual-Machine-Image-Installation-Instructions-VirtualBox-only-.html
+permalink: Vagrant-Virtual-Machine-Image-Installation-Instructions-VirtualBox-only-
 summary:
 ---
 
@@ -13,7 +13,7 @@ summary:
 
 <div class="confluence-information-macro-body">
 
-As of Release 5, Avalon no longer supports installation via Vagrant. For releases up to 4.0, these instructions will still be applicable. For Release 5 installation instructions, [click here.](/doc/en/lb2/Manual-Puppet-Install.html)
+As of Release 5, Avalon no longer supports installation via Vagrant. For releases up to 4.0, these instructions will still be applicable. For Release 5 installation instructions, [click here.](Manual-Puppet-Install)
 
 </div>
 
@@ -142,7 +142,7 @@ The Avalon Media System requires several ports to be open to client browsers. Th
 
 ## Using the System
 
-You can find specific information about using the system in the [Collection Manager's Guide](https://wiki.dlib.indiana.edu/display/VarVideo/Collection+Manager%27s+Guide#CollectionManagersGuide).  [Sample content](/doc/en/lb2/Install-Sample-Content-Via-Command-Line.html) is available for your convenience.  Upload new items individually or by batch directly via SFTP using the following settings:
+You can find specific information about using the system in the [Collection Manager's Guide](https://wiki.dlib.indiana.edu/display/VarVideo/Collection+Manager%27s+Guide#CollectionManagersGuide).  [Sample content](Install-Sample-Content-Via-Command-Line) is available for your convenience.  Upload new items individually or by batch directly via SFTP using the following settings:
 
 <table>
   <tbody>
@@ -161,6 +161,6 @@ You can find specific information about using the system in the [Collection Mana
   </tbody>
 </table>
 
-[Configure additional features](/doc/en/lb2/Technical-Documentation.html#TechnicalDocumentation-ConfiguringAvalon)
+[Configure additional features](Technical-Documentation#TechnicalDocumentation-ConfiguringAvalon)
 
-[Known Issues](/doc/en/lb2/Known-Issues.html) - a list of bugs, workarounds, and cautions.
+[Known Issues](Known-Issues) - a list of bugs, workarounds, and cautions.

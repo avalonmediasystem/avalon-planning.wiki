@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Master-and-Derivative-File-Locations.html
+permalink: Master-and-Derivative-File-Locations
 summary:
 ---
 
@@ -21,7 +21,7 @@ Derivative file locations can be found on the Fedora object's derivativeFile dat
 
 ### Master Files
 
-Master files (the original, pre-transcoding, uploaded files) are stored in the path specified by the `matterhorn.media_path` key in `config/avalon.yml`, and (optionally) [deleted or moved elsewhere after processing](/doc/en/lb2/Master-File-Management.html). The location of the master file is turned into a URL via the following steps:
+Master files (the original, pre-transcoding, uploaded files) are stored in the path specified by the `matterhorn.media_path` key in `config/avalon.yml`, and (optionally) [deleted or moved elsewhere after processing](Master-File-Management). The location of the master file is turned into a URL via the following steps:
 
 1.  Avalon grabs a list of mount points from the system and parses it, discarding everything that's not tagged as either `smbfs`, `cifs`, or `nfs`. (These are the only three remote file systems Avalon recognizes at the moment; we can add more if necessary.)
 2.  It then creates a hash of mount points to absolute prefixes (e.g., `{ '/var/avalon/masterfiles/' => 'nfs://some.server.northwestern.edu/masterfiles/' }`)

@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Avalon-Media-System.html
+permalink: Avalon-Media-System
 summary:
 ---
 
@@ -18,7 +18,7 @@ _
 
 <div class="panelContent">
 
-**Avalon 5.1.3 is now available! Learn [what's new](/doc/en/lb2/What-s-New-in-Avalon-5.html) and [try it out](http://www.avalonmediasystem.org/try-out-avalon-51)!  
+**Avalon 5.1.3 is now available! Learn [what's new](What-s-New-in-Avalon-5) and [try it out](http://www.avalonmediasystem.org/try-out-avalon-51)!  
 **
 
 The best place to start learning is the **[Avalon Media System project website](http://www.avalonmediasystem.org/)**. 
@@ -37,7 +37,7 @@ Project background documents are linked below.
 *   IU press release, March 10, 2015: [IU Libraries and partners receive $931,000 from Mellon Foundation grants](http://news.indiana.edu/releases/iu/2015/03/mellon-grants-digital-preservation.shtml)
 *   IU press release, November 30, 2011: [IU receives grant to create software system for video and audio collections](http://librarytechnology.org/ltg-displaytext.pl?RC=16373)
 *   [Original IMLS Planning Grant Site](https://wiki.dlib.indiana.edu/display/VOV/Variations+on+Video+Planning+Grant)
-*   [Project Updates](/doc/en/lb2/Avalon-Project-Updates.html)
+*   [Project Updates](Avalon-Project-Updates)
 
 For more information, please contact the Project Directors:
 
@@ -50,20 +50,20 @@ For **partners** and others wanting to try out the system or install it.
 
 *   [Try out Avalon on a test server](http://www.avalonmediasystem.org/try-out-avalon-51)
 *   [Download a virtual machine image of Avalon, or install it manually](http://www.avalonmediasystem.org/download)
-*   [Quick links to Avalon technical documentation](/doc/en/lb2/Technical-Documentation.html)
+*   [Quick links to Avalon technical documentation](Technical-Documentation)
 *   [Supported Browsers and Platforms](https://wiki.dlib.indiana.edu/display/VarVideo/Supported+Browsers+and+Platforms)
-*   [Avalon Release Roadmap](/doc/en/lb2/Avalon-Release-Road-Map.html)
+*   [Avalon Release Roadmap](Avalon-Release-Road-Map)
 
 For **developers**
 
-*   [Set up a development environment](/doc/en/lb2/Getting-Started.html)
+*   [Set up a development environment](Getting-Started)
 *   [Visit Avalon on Github](https://github.com/avalonmediasystem/avalon)
 *   [Visit Avalon's board on Waffle.io](https://waffle.io/avalonmediasystem/avalon)
 
 For **collection managers**
 
-*   [Avalon Collections Guide](/doc/en/lb2/Avalon-Collections-Guide.html)
-*   [Batch Ingest](/doc/en/lb2/Batch-Ingest-Package-Format.html)
+*   [Avalon Collections Guide](Avalon-Collections-Guide)
+*   [Batch Ingest](Batch-Ingest-Package-Format)
 
 **Development Partners/Funders**
 

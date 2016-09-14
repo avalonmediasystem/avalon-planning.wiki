@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Delivering-Avalon-Content-through-a-Learning-Management-System-LMS-.html
+permalink: Delivering-Avalon-Content-through-a-Learning-Management-System-LMS-
 summary:
 ---
 
@@ -22,7 +22,7 @@ _
 
 **Delivering Avalon Content through a Learning Management System (LMS)**
 
-Avalon LTI support has been tested with the following LMS systems: Blackboard, Canvas and Sakai.  With LTI integration Avalon can provide course-specific content to verified LMS users. To do so first requires [technical set-up of Avalon’s LTI tool](/doc/en/lb2/Avalon-LTI-tool.html) within an LMS by the LMS administrator. Then items can be made accessible to the course. For this you will need to ask the LMS administrator how to obtain a course id.
+Avalon LTI support has been tested with the following LMS systems: Blackboard, Canvas and Sakai.  With LTI integration Avalon can provide course-specific content to verified LMS users. To do so first requires [technical set-up of Avalon’s LTI tool](Avalon-LTI-tool) within an LMS by the LMS administrator. Then items can be made accessible to the course. For this you will need to ask the LMS administrator how to obtain a course id.
 
  Managers and Editors can assign access to a specific item using the course id. Here is how to provide course-specific access to an item:
 

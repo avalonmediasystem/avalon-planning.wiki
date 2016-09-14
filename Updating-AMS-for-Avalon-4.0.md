@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Updating-AMS-for-Avalon-4.0.html
+permalink: Updating-AMS-for-Avalon-4.0
 summary:
 ---
 

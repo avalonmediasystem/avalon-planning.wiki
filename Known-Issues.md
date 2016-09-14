@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Known-Issues.html
+permalink: Known-Issues
 summary:
 ---
 
@@ -27,7 +27,7 @@ This documentation is for Release 5.x. For the Release 4.x version of this page,
 
 ### Delayed Job
 
-*   In some versions of Delayed Job, a process can go out of control and hog resources. Here are [instructions for restarting delayed job](/doc/en/lb2/Restart-Delayed-Job.html).
+*   In some versions of Delayed Job, a process can go out of control and hog resources. Here are [instructions for restarting delayed job](Restart-Delayed-Job).
 
 ### Skip Transcoding
 
@@ -65,4 +65,4 @@ This documentation is for Release 5.x. For the Release 4.x version of this page,
 
 *   Newly created markers do not display their Time value in the tooltip that displays when the mouse cursor is over the marker icon in the media player.
 
-[Back to Avalon Collections Guide](/doc/en/lb2/Avalon-Collections-Guide.html)
+[Back to Avalon Collections Guide](Avalon-Collections-Guide)

@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Avalon-Collections-Guide.html
+permalink: Avalon-Collections-Guide
 summary:
 ---
 
@@ -36,7 +36,7 @@ The Avalon Collections Guide for Avalon Media System explains Avalon features, f
 
 ### Accessibility
 
-See the [Avalon Accessibility](/doc/en/lb2/Avalon-Accessibility.html) entry for information regarding the accessibility of the Avalon site and media player.
+See the [Avalon Accessibility](Avalon-Accessibility) entry for information regarding the accessibility of the Avalon site and media player.
 
 ### Logging In
 
@@ -98,7 +98,7 @@ In order to create or update unit names, the unit configuration file must be upd
 
 ### Creating a Collection
 
-If you are creating a collection for real use, as a pilot or in production, review the advice in [Managing Collections Efficiently](/doc/en/lb2/Managing-Collections-Efficiently.html) before deciding on your workflow.
+If you are creating a collection for real use, as a pilot or in production, review the advice in [Managing Collections Efficiently](Managing-Collections-Efficiently) before deciding on your workflow.
 
 1.  You must be logged in as a manager in Avalon to create a collection. If you are not a manager, request to be added to the Manager group by an Avalon administrator (see [Collection Members Roles](about:blank#AvalonCollectionsGuide-CollectionMembersRoles)).
     1.  A note on manager access: Manager access will not automatically give access to view or edit other collections within that unit. To gain access to other collections in a unit, a manager for those other collections will need to add you in a staff role (manager, editor, or depositor).
@@ -201,7 +201,7 @@ The other way to set a custom thumbnail and poster image is on the Preview page.
 
 ### File Management
 
-If you are creating a collection for real use, as a pilot or in production, review the advice in [Managing Collections Efficiently](/doc/en/lb2/Managing-Collections-Efficiently.html) before deciding on your workflow.
+If you are creating a collection for real use, as a pilot or in production, review the advice in [Managing Collections Efficiently](Managing-Collections-Efficiently) before deciding on your workflow.
 
 *   Types of files, size of files, etc
 
@@ -279,7 +279,7 @@ If you are creating a collection for real use, as a pilot or in production, revi
 
 *   Deleting a content file of an Avalon item does not automatically delete that content file and its derivatives. If you would like those items deleted, follow the prompt “Several clean up jobs have been sent out. Their statuses can be viewed by your sysadmin at /var/www/avalon/shared/log/matterhorn_cleanup.log”  
 
-[See Known Issues for Creating Single Item](/doc/en/lb2/Known-Issues.html)
+[See Known Issues for Creating Single Item](Known-Issues)
 
 #### Uploading via a file dropbox
 
@@ -339,8 +339,8 @@ If you are creating a collection for real use, as a pilot or in production, revi
 *   Multiple content files within a single Avalon item
     *   If a single Avalon item is made up of multiple content files, those content files can be uploaded separately to the item, labeled individually, given different thumbnails (for video files only) and reordered at any time. If there is more than one content file, each content file will be listed on the Avalon item’s page and can be selected for individual playback. Labels specific to these content files can be helpful for users to better understand the content of the item. If no label is provided for a content file, the file name will be listed. You must click Save or Save and continue at the bottom of the Manage file(s) page for labels to persist.
 *   Defining structure within a single content file
-    *   Structure can also be defined within a single content file. To do this, go to the "Structure" section of an Avalon item and add or edit structure using either the Raw XML or Graphical forms. Screen shots describing this process can be found on [Using the graphical xml editor for adding structure to files](/doc/en/lb2/Using-the-graphical-xml-editor-for-adding-structure-to-files.html).
-    *   Alternatively, structure files can be included in a batch ingest package. For each file in the spreadsheet with a filename like "filename.mp4", if a file exists in the same directory called "filename.mp4.structure.xml" it will be attached as structure to that file. See the [Batch Ingest Package Format - Adding structure files via batch](/doc/en/lb2/Batch-Ingest-Package-Format.html#BatchIngestPackageFormat-Addingstructurefilesviabatch) for more details.
+    *   Structure can also be defined within a single content file. To do this, go to the "Structure" section of an Avalon item and add or edit structure using either the Raw XML or Graphical forms. Screen shots describing this process can be found on [Using the graphical xml editor for adding structure to files](Using-the-graphical-xml-editor-for-adding-structure-to-files).
+    *   Alternatively, structure files can be included in a batch ingest package. For each file in the spreadsheet with a filename like "filename.mp4", if a file exists in the same directory called "filename.mp4.structure.xml" it will be attached as structure to that file. See the [Batch Ingest Package Format - Adding structure files via batch](Batch-Ingest-Package-Format#BatchIngestPackageFormat-Addingstructurefilesviabatch) for more details.
     *   NOTE: Defining structure within a single content file is an advanced feature. It is possible to define structures that will not work within the media player (time stamps and order can be defined so they do not match the actual content). Proceed with caution.
 *   Adding captions to a content file
     *   Captions can be added to a content file from the Structure edit page by clicking the "+" button in the Captions column and then clicking the "Upload" button and choosing a WebVTT or WebSRT file from your local file system.
@@ -348,7 +348,7 @@ If you are creating a collection for real use, as a pilot or in production, revi
 
 ### Access Control
 
-See [Avalon LTI tool](/doc/en/lb2/Avalon-LTI-tool.html) for information about configuring Avalon for use in Learning Management Systems (LMS).
+See [Avalon LTI tool](Avalon-LTI-tool) for information about configuring Avalon for use in Learning Management Systems (LMS).
 
 *   Avalon provides stream-level protection for desktop and mobile streams through session token validation. Tokens are passed between Avalon and the streaming server (Adobe Media Server or Red5) when a valid Avalon session exists. These tokens last for 20 minutes.
 *   Access control options must be adjusted manually in the Avalon user interface. Batch uploaded items that are designated to be Published automatically default to the Collection member only access control option.  
@@ -360,7 +360,7 @@ See [Avalon LTI tool](/doc/en/lb2/Avalon-LTI-tool.html) for information about c
     *   Assign special access to:  Designated individuals, groups, or users visiting from specified IP addresses or address ranges can view these items. Special access will be limited to specified date ranges if dates are provided. Users in the Collection members group can always see these items.
     *   Hide from search results:  This option exists for items you wish to keep available via URL only. Items with this setting cannot be discovered via search or browse.
     *   Published vs. Unpublished:  Unpublished items are only viewable to collection members. To make Avalon items viewable to other users, you must publish the item. Publishing an item occurs in the Preview section of the process.
-    *   Assigning special access to an External Group provides a method to deliver [course-specific content through a Learning Management System (LMS)](/doc/en/lb2/Delivering-Avalon-Content-through-a-Learning-Management-System-LMS-.html) or to grant access to groups managed through an external [LDAP service configured by a system administrator](https://wiki.dlib.indiana.edu/display/VarVideo/LDAP+Access+Control).   
+    *   Assigning special access to an External Group provides a method to deliver [course-specific content through a Learning Management System (LMS)](Delivering-Avalon-Content-through-a-Learning-Management-System-LMS-) or to grant access to groups managed through an external [LDAP service configured by a system administrator](https://wiki.dlib.indiana.edu/display/VarVideo/LDAP+Access+Control).   
 
 *   A user can share a unique URL to an Avalon item or section. The item and section URLs can be found on the item's page by clicking the Share button underneath the video or audio player. The item will be accessible only to users who are authorized to have access through the access control options.
 *   To set up temporary access for a user who is unaffiliated with your institution, contact your system administrator.
@@ -401,12 +401,12 @@ Avalon can optionally be configured by system administrators to utilize "Externa
 
 *   Items and sections of items that are published can be easily shared by clicking the Share button below the player and copying the URLs provided in the Object or Section fields of the Share this resource tab. Access will be determined by access control level on the item. 
 *   To copy a specific section, select the section from the Sections list below the player, then copy the URL shown in the Section field under the Share this resource tab. 
-*   These URLs are permanent links that are created for each item and for each section of an item. For more details (including how to define permalinks used at your institution), see [Permalinks](/doc/en/lb2/Permalinks.html) in the Avalon Media System Technical Documentation.
+*   These URLs are permanent links that are created for each item and for each section of an item. For more details (including how to define permalinks used at your institution), see [Permalinks](Permalinks) in the Avalon Media System Technical Documentation.
 *   Optionally, Avalon also allows preexisting PURLs or Handles to be entered for any object and its sub parts. This is done on the Resource Description (for the item as a whole) and Manage File(s) (for an item's sub parts) Item Edit pages. Tooltips have been added to these pages to assist with this feature.  
 
 *   If an item does not contain sections, there will still be URLs for both Object and Section under the Share this resource tab. Either URL will work to share the entire item in this case.
 
-[See Known Issues for Sharing via URL/Permalink](/doc/en/lb2/Known-Issues.html)
+[See Known Issues for Sharing via URL/Permalink](Known-Issues)
 
 ### Bulk Editing 
 

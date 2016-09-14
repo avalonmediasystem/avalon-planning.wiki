@@ -5,8 +5,8 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Release-Notes.html
+permalink: Release-Notes
 summary:
 ---
 
-## [5.0 Release Notes](/doc/en/lb2/5.0-Release-Notes.html)
+## [5.0 Release Notes](5.0-Release-Notes)

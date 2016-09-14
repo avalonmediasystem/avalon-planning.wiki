@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Manual-Installation-Instructions.html
+permalink: Manual-Installation-Instructions
 summary:
 ---
 
@@ -25,7 +25,7 @@ This documentation is for Release 5.x. For documentation on previous releases, p
 
 </div>
 
-These instructions provide a recipe for building your own all-in-one Avalon system from scratch on CentOS or Red Hat Enterprise Linux, version 6.x is supported, 7.x is experimental.  Please note that while an all-in-one installation as outlined here is certainly suitable for testing and demos,  a single, all-in-one, server may not be suitable for production environments.  For recipes on building each piece of the Avalon system on different hosts, (as would typically be done for a production environment), please see the instructions for (standalone) environments here:  [Fedora (standalone)](/doc/en/lb2/Fedora-standalone-.html), [MySQL (standalone)](/doc/en/lb2/MySQL-standalone-.html), [Web (standalone)](/doc/en/lb2/Web-standalone-.html), [Solr (standalone)](/doc/en/lb2/Solr-standalone-.html), [Red5 (standalone)](/doc/en/lb2/Red5-standalone-.html), and [Matterhorn (standalone)](/doc/en/lb2/Matterhorn-standalone-.html).
+These instructions provide a recipe for building your own all-in-one Avalon system from scratch on CentOS or Red Hat Enterprise Linux, version 6.x is supported, 7.x is experimental.  Please note that while an all-in-one installation as outlined here is certainly suitable for testing and demos,  a single, all-in-one, server may not be suitable for production environments.  For recipes on building each piece of the Avalon system on different hosts, (as would typically be done for a production environment), please see the instructions for (standalone) environments here:  [Fedora (standalone)](Fedora-standalone-.html), [MySQL (standalone)](/doc/en/lb2/MySQL-standalone-.html), [Web (standalone)](/doc/en/lb2/Web-standalone-.html), [Solr (standalone)](/doc/en/lb2/Solr-standalone-.html), [Red5 (standalone)](/doc/en/lb2/Red5-standalone-.html), and [Matterhorn (standalone)](/doc/en/lb2/Matterhorn-standalone-).
 
 ## Ready the Installation Environment
 
@@ -612,7 +612,7 @@ Add matterhorn user to the avalon group.
 
 `usermod -G avalon matterhorn`
 
-Optional, but recommended to avoid problems with batch ingest: [Change number of processes available to matterhorn user](/doc/en/lb2/Optimizing-Matterhorn-System-Resources.html).
+Optional, but recommended to avoid problems with batch ingest: [Change number of processes available to matterhorn user](Optimizing-Matterhorn-System-Resources).
 
 ## Apache Passenger and Ruby
 
@@ -842,7 +842,7 @@ development:
   url: http://matterhorn_system_account:CHANGE_ME@localhost:8080/
 ```
 
-Create _ /var/www/avalon/config/avalon.yml_ and base it off of _/var/www/avalon/config/avalon.yml.example_. Consult the [documentation](/doc/en/lb2/Configuration-Files.html) to customize this file for your installation. 
+Create _ /var/www/avalon/config/avalon.yml_ and base it off of _/var/www/avalon/config/avalon.yml.example_. Consult the [documentation](Configuration-Files) to customize this file for your installation. 
 
 ```js
 development:
@@ -866,7 +866,7 @@ rake secret
 
  grab the output of rake secret and add it to secrets.yml where instructed.
 
-More information: [Configuration Files#config/secrets.yml](/doc/en/lb2/Configuration-Files.html#ConfigurationFiles-config/secrets.yml)
+More information: [Configuration Files#config/secrets.yml](Configuration-Files#ConfigurationFiles-config/secrets.yml)
 
 Create controlled_vocabulary.yml
 
@@ -977,7 +977,7 @@ To manually start a batch ingest job, run as avalon user
 
 `rake avalon:batch:ingest`
 
-To make batch ingest run automatically whenever a [manifest](/doc/en/lb2/Batch-Ingest-Package-Format.html) is present, you need to add a cron job. This cron job can be created by the [whenever gem](https://github.com/javan/whenever) from reading [`config/schedule.rb`](https://github.com/avalonmediasystem/avalon/blob/master/config/schedule.rb). To preview, run
+To make batch ingest run automatically whenever a [manifest](Batch-Ingest-Package-Format) is present, you need to add a cron job. This cron job can be created by the [whenever gem](https://github.com/javan/whenever) from reading [`config/schedule.rb`](https://github.com/avalonmediasystem/avalon/blob/master/config/schedule.rb). To preview, run
 
 `whenever`
 
@@ -989,9 +989,9 @@ You should get the cron job automatically if you were deploying from Capistrano.
 
 ## Using the System
 
-You can find specific information about using the system in the [Collection Manager's Guide](https://wiki.dlib.indiana.edu/display/VarVideo/Collection+Manager%27s+Guide#CollectionManagersGuide).  [Sample content](/doc/en/lb2/Install-Sample-Content-Via-Command-Line.html) is available for your convenience.  Upload new items individually or by batch directly via SFTP using the avalondrop account you created above.
+You can find specific information about using the system in the [Collection Manager's Guide](https://wiki.dlib.indiana.edu/display/VarVideo/Collection+Manager%27s+Guide#CollectionManagersGuide).  [Sample content](Install-Sample-Content-Via-Command-Line) is available for your convenience.  Upload new items individually or by batch directly via SFTP using the avalondrop account you created above.
 
-[Configure additional feataures](/doc/en/lb2/Technical-Documentation.html#TechnicalDocumentation-ConfiguringAvalon)
+[Configure additional feataures](Technical-Documentation#TechnicalDocumentation-ConfiguringAvalon)
 
 [Known Issues](https://wiki.dlib.indiana.edu/display/VarVideo/Known+Issues) - a list of bugs, workarounds, and cautions.
 

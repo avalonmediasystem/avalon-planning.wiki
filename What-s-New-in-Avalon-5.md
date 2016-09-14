@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/What-s-New-in-Avalon-5.html
+permalink: What-s-New-in-Avalon-5
 summary:
 ---
 
@@ -21,7 +21,7 @@ Add whole audio tracks or clips to playlists
 
 A lightweight API for importing metadata and links to existing derivatives into Avalon.
 
-See the [API documentation](/doc/en/lb2/Avalon-Ingest-API.html) for more information.
+See the [API documentation](Avalon-Ingest-API) for more information.
 
 **Access control and metadata enhancements**
 
@@ -96,4 +96,4 @@ Release 5.1.3 is a minor bugfix release.
 
 * * *
 
-Users of Avalon 4 can take advantage of these new features by [Upgrading to Avalon 5.1.](/doc/en/lb2/Upgrading-Avalon-4.x-to-Avalon-5.x.html)
+Users of Avalon 4 can take advantage of these new features by [Upgrading to Avalon 5.1.](Upgrading-Avalon-4.x-to-Avalon-5.x)

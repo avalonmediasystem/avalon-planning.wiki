@@ -5,13 +5,13 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/What-s-New-in-Avalon-3.2.html
+permalink: What-s-New-in-Avalon-3.2
 summary:
 ---
 
 Release 3.2 of Avalon brings several new features. Learn about these and how to use or configure them below.
 
-Users of Avalon 3.1 can take advantage of these new features by [Upgrading Avalon 3.1 to Avalon 3.2](/doc/en/lb2/Upgrading-Avalon-3.1-to-Avalon-3.2.html).
+Users of Avalon 3.1 can take advantage of these new features by [Upgrading Avalon 3.1 to Avalon 3.2](Upgrading-Avalon-3.1-to-Avalon-3.2).
 
 For a more comprehensive list of changes, see the [3.2 release notes](https://bugs.dlib.indiana.edu/secure/ReleaseNote.jspa?version=11185&styleName=Html&projectId=10291).
 

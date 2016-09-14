@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Avalon-LTI-tool.html
+permalink: Avalon-LTI-tool
 summary:
 ---
 
@@ -30,7 +30,7 @@ The authentication settings for LTI are added to config/authentication.yml with 
 
 ## Configure hash keys
 
-There are more lti configuration options in config/lti.yml, which tells avalon where to look for user, class and lms information in the hash received from the LMS. These are the default values that are hard-coded into our version of the [gem omniauth-lti](https://github.com/avalonmediasystem/omniauth-lti/blob/master/lib/omniauth/strategies/lti.rb#L31). You'll only need to add the lti.yml if any of these values are different for your LMS.  You might want to follow [this recipe](/doc/en/lb2/Using-a-single-value-for-LTI-course-context-id-name-and-label-VOV-2993-.html) for choosing values to avoid confusion in the interface.
+There are more lti configuration options in config/lti.yml, which tells avalon where to look for user, class and lms information in the hash received from the LMS. These are the default values that are hard-coded into our version of the [gem omniauth-lti](https://github.com/avalonmediasystem/omniauth-lti/blob/master/lib/omniauth/strategies/lti.rb#L31). You'll only need to add the lti.yml if any of these values are different for your LMS.  You might want to follow [this recipe](Using-a-single-value-for-LTI-course-context-id-name-and-label-VOV-2993-) for choosing values to avoid confusion in the interface.
 
 ```
 ---

@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Getting-Started-Linux-.html
+permalink: Getting-Started-Linux-
 summary:
 ---
 
@@ -146,7 +146,7 @@ git checkout 1.4.x
 cd ..
 ```
 
-Config avalon based upon the [Configuration Files](/doc/en/lb2/Configuration-Files.html) page.  Note that Matterhorn config files can be put in the felix_conf directory and copied over with the felix:config rake task.
+Config avalon based upon the [Configuration Files](Configuration-Files) page.  Note that Matterhorn config files can be put in the felix_conf directory and copied over with the felix:config rake task.
 
 To configure Devise and Blacklight Secret Key, in your avalon directory run the following command:
 

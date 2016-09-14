@@ -5,107 +5,107 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Developer-Documentation.html
+permalink: Developer-Documentation
 summary:
 ---
 
 ## Getting started
 
-[System Requirements](/doc/en/lb2/System-Requirements.html)
+[System Requirements](System-Requirements)
 
-[Components](/doc/en/lb2/Components.html)
+[Components](Components)
 
 Base System Installation
 
-[Linux](/doc/en/lb2/Getting-Started-Linux-.html) (RHEL)
+[Linux](Getting-Started-Linux-) (RHEL)
 
-[OS X](/doc/en/lb2/Getting-Started-OS-X-.html)
+[OS X](Getting-Started-OS-X-)
 
-[Puppet](/doc/en/lb2/Manual-Puppet-Install.html) (automatic and manual)
+[Puppet](Manual-Puppet-Install) (automatic and manual)
 
-[Adobe Media Server](/doc/en/lb2/Install-Adobe-Media-Server.html)
+[Adobe Media Server](Install-Adobe-Media-Server)
 
-[Configuration Files](/doc/en/lb2/Configuration-Files.html)
+[Configuration Files](Configuration-Files)
 
-[Creating an End-User VM Image](/doc/en/lb2/Creating-an-End-User-VM-Image.html)
+[Creating an End-User VM Image](Creating-an-End-User-VM-Image)
 
 ## Design and infrastructure
 
-[Dependency Graphs](/doc/en/lb2/Dependency-Graphs.html)
+[Dependency Graphs](Dependency-Graphs)
 
-[I](/doc/en/lb2/Interface-configuration.html)[nterface Configuration](/doc/en/lb2/Interface-configuration.html)
+[I](Interface-configuration.html)[nterface Configuration](/doc/en/lb2/Interface-configuration)
 
 [Supported Source Formats and Codecs](https://wiki.dlib.indiana.edu/display/VarVideo/Avalon+Media+System+Supported+Source+Formats+and+Codecs)
 
 Release Planning
 
-*   [Release Zero](/doc/en/lb2/Release-Zero-planning.html)
-*   [Release One](/doc/en/lb2/Release-One-planning.html)
+*   [Release Zero](Release-Zero-planning)
+*   [Release One](Release-One-planning)
 
-[Wireframes and Sketches](/doc/en/lb2/Wireframes-Sketches-and-UI-Work.html)
+[Wireframes and Sketches](Wireframes-Sketches-and-UI-Work)
 
-*   [Access Control and Authentication](/doc/en/lb2/Access-control-and-authentication.html)
-*   [Ingest and Discovery](/doc/en/lb2/Ingest-and-discovery.html)
+*   [Access Control and Authentication](Access-control-and-authentication)
+*   [Ingest and Discovery](Ingest-and-discovery)
 
-[Workflow Documentation](/doc/en/lb2/Workflow-documentation.html)
+[Workflow Documentation](Workflow-documentation)
 
-[Version Control](/doc/en/lb2/Version-control.html)
+[Version Control](Version-control)
 
-[Video player](/doc/en/lb2/MediaElement.js-player.html)
+[Video player](MediaElement.js-player)
 
-[User, Group and Class Access](/doc/en/lb2/User-Group-and-Class-Access.html)
+[User, Group and Class Access](User-Group-and-Class-Access)
 
-[System Overview](/doc/en/lb2/System-Overview.html) 
+[System Overview](System-Overview) 
 
 ## Metadata and modeling
 
-[Batch Ingest Package Format](/doc/en/lb2/Batch-Ingest-Package-Format.html)
+[Batch Ingest Package Format](Batch-Ingest-Package-Format)
 
-[Resource Description Help](/doc/en/lb2/Resource-Description-Help.html)
+[Resource Description Help](Resource-Description-Help)
 
-[Metadata Crosswalks](/doc/en/lb2/Metadata-Crosswalks.html)
+[Metadata Crosswalks](Metadata-Crosswalks)
 
 ## Testing environments
 
-[Test Media](/doc/en/lb2/Test-Media.html)
+[Test Media](Test-Media)
 
-[Test Servers](/doc/en/lb2/Test-Servers.html)
+[Test Servers](Test-Servers)
 
 ## Technical Documentation
 
 [Quick links to Avalon technical documentation](https://wiki.dlib.indiana.edu/display/VarVideo/Technical+Documentation)
 
-[Bulk editing](/doc/en/lb2/Bulk-editing.html)
+[Bulk editing](Bulk-editing)
 
-[Troubleshooting Guide](/doc/en/lb2/Troubleshooting-Guide.html)
+[Troubleshooting Guide](Troubleshooting-Guide)
 
 ## Migration/Upgrade
 
-[Migration Scripts](/doc/en/lb2/Migration-Scripts.html)
+[Migration Scripts](Migration-Scripts)
 
-[R2 Upgrade](/doc/en/lb2/R2-Upgrade.html)
+[R2 Upgrade](R2-Upgrade)
 
-[R3 Upgrade](/doc/en/lb2/R3-Upgrade.html)
+[R3 Upgrade](R3-Upgrade)
 
-[Hydra 7 + Blacklight 4 + Bootstrap 3 + Rails 4 Upgrade](/doc/en/lb2/Hydra-7-Blacklight-4-Bootstrap-3-Rails-4-Upgrade.html)
+[Hydra 7 + Blacklight 4 + Bootstrap 3 + Rails 4 Upgrade](Hydra-7-Blacklight-4-Bootstrap-3-Rails-4-Upgrade)
 
 ## Team only pages (Restricted access)
 
-[Test Process for Release 5](/doc/en/lb2/Test-Process-for-Release-5.html)
+[Test Process for Release 5](Test-Process-for-Release-5)
 
-[Avalon Testers](/doc/en/lb2/Avalon-Testers.html)
+[Avalon Testers](Avalon-Testers)
 
 [Test Results](https://wiki.dlib.indiana.edu/display/VarVideo/Avalon+Test+Results)
 
-[Test Server Credentials](/doc/en/lb2/Test-server-documentation.html)
+[Test Server Credentials](Test-server-documentation)
 
-[How to Give a User Edit Access on Pawpaw](/doc/en/lb2/HOWTO-Give-a-user-edit-access-on-pawpaw.html)
+[How to Give a User Edit Access on Pawpaw](HOWTO-Give-a-user-edit-access-on-pawpaw)
 
 [NU Pilot](https://wiki.dlib.indiana.edu/display/VarVideo/NU-Avalon+Pilot)
 
-[Hydra and Fedora Content Models](/doc/en/lb2/Hydra-and-Fedora-Content-Modeling.html)
+[Hydra and Fedora Content Models](Hydra-and-Fedora-Content-Modeling)
 
-[Metadata Standards](/doc/en/lb2/Metadata-standards.html)
+[Metadata Standards](Metadata-standards)
 
 [Encoding Profiles](https://wiki.dlib.indiana.edu/display/VarVideo/Encoding+Profiles)
 
@@ -113,10 +113,10 @@ Release Planning
 
 [VOV-3004 - Different video bitrates testing](https://wiki.dlib.indiana.edu/display/VarVideo/VOV-3004+-+Various+video+bit+rates+for+performance+testing)
 
-[Cleanly delete a Media Object](/doc/en/lb2/Cleanly-delete-a-Media-Object.html)
+[Cleanly delete a Media Object](Cleanly-delete-a-Media-Object)
 
 [VOV-3646 - Derivative Storage Issue](https://wiki.dlib.indiana.edu/display/VarVideo/VOV-3646+-+I+want+to+know+how+to+support+long+term+growth+for+derivative+storage+and+access)
 
 ## Out of date documentation
 
-[Technical Investigations](/doc/en/lb2/Technical-Investigations.html)
+[Technical Investigations](Technical-Investigations)

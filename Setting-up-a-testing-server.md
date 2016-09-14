@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Setting-up-a-testing-server.html
+permalink: Setting-up-a-testing-server
 summary:
 ---
 
@@ -13,7 +13,7 @@ summary:
 
 <div class="confluence-information-macro-body">
 
-These instructions are out of date. Use [Getting Started](/doc/en/lb2/Getting-Started.html) instead.
+These instructions are out of date. Use [Getting Started](Getting-Started) instead.
 
 </div>
 

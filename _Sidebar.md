@@ -1,12 +1,7 @@
-# Getting Started
-
-[[test one ]]
-
-# User guides
-
-[[ test 2]] 
-
-
-# Production Environments
-
-# Avalon in the Cloud
+## Quick Start/Demo
+## Installing Avalon
+## Upgrading Avalon
+## Using Avalon
+## Configuring Avalon
+## Development
+## Avalon in the Cloud

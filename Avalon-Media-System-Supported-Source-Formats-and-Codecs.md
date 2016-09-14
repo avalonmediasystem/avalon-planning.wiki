@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Avalon-Media-System-Supported-Source-Formats-and-Codecs.html
+permalink: Avalon-Media-System-Supported-Source-Formats-and-Codecs
 summary:
 ---
 

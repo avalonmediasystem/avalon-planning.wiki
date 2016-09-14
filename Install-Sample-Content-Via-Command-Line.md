@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Install-Sample-Content-Via-Command-Line.html
+permalink: Install-Sample-Content-Via-Command-Line
 summary:
 ---
 
@@ -13,7 +13,7 @@ summary:
 
 <div class="confluence-information-macro-body">
 
- This documentation is for Release 5.x, 4.x and 3.x.  For the release 1 and 2 version of this page, see [Install Sample Content Using Avalon](/doc/en/lb2/Install-Sample-Content-Using-Avalon.html).
+ This documentation is for Release 5.x, 4.x and 3.x.  For the release 1 and 2 version of this page, see [Install Sample Content Using Avalon](Install-Sample-Content-Using-Avalon).
 
 </div>
 

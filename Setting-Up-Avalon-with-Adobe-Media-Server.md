@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Setting-Up-Avalon-with-Adobe-Media-Server.html
+permalink: Setting-Up-Avalon-with-Adobe-Media-Server
 summary:
 ---
 

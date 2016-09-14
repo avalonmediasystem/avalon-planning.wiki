@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Upgrading-Vagrant-install.html
+permalink: Upgrading-Vagrant-install
 summary:
 ---
 
@@ -13,7 +13,7 @@ summary:
 
 <div class="confluence-information-macro-body">
 
-These instructions will walk you through the process of upgrading an R1 avalon install that was made using [vagrant](/doc/en/lb2/Vagrant-Virtual-Machine-Image-Installation-Instructions-VirtualBox-only-.html) to R2.
+These instructions will walk you through the process of upgrading an R1 avalon install that was made using [vagrant](Vagrant-Virtual-Machine-Image-Installation-Instructions-VirtualBox-only-) to R2.
 
 </div>
 

@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Getting-Started-OS-X-.html
+permalink: Getting-Started-OS-X-
 summary:
 ---
 

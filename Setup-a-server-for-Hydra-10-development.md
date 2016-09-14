@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Setup-a-server-for-Hydra-10-development.html
+permalink: Setup-a-server-for-Hydra-10-development
 summary:
 ---
 

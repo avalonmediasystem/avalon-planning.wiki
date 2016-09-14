@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Avalon-and-Fedora-4.html
+permalink: Avalon-and-Fedora-4
 summary:
 ---
 

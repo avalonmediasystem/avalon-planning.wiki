@@ -5,13 +5,13 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/What-s-New-in-Avalon-3.1.html
+permalink: What-s-New-in-Avalon-3.1
 summary:
 ---
 
 Release 3.1 of Avalon brings several new features. Learn about these and how to use or configure them below.
 
-Users of Avalon 3.0 can take advantage of these new features by [Upgrading Avalon 3.0 to Avalon 3.1](/doc/en/lb2/Upgrading-Avalon-3.0-to-Avalon-3.1.html)
+Users of Avalon 3.0 can take advantage of these new features by [Upgrading Avalon 3.0 to Avalon 3.1](Upgrading-Avalon-3.0-to-Avalon-3.1)
 
 A full list of changes are in the [3.1 release notes](https://bugs.dlib.indiana.edu/secure/ReleaseNote.jspa?projectId=10291&version=11169).
 
@@ -19,7 +19,7 @@ A video demonstration of Avalon 3.1 is available: [http://purl.dlib.indiana.edu
 
 ## Use LDAP to restrict item accessibility
 
-Avalon can now be configured to use LDAP groups for controlling access to media objects. More information can be found here: [LDAP Access Control](/doc/en/lb2/LDAP-Access-Control.html)
+Avalon can now be configured to use LDAP groups for controlling access to media objects. More information can be found here: [LDAP Access Control](LDAP-Access-Control)
 
 ## Change a thumbnail after the master file is gone
 
@@ -27,7 +27,7 @@ Changes have been made to the way Avalon generates thumbnail images from video f
 
 ## Add a previously existing PURL or Handle to an Avalon object
 
-In addition to automatically generating Permalinks for an Avalon object ([if configured to do so](/doc/en/lb2/Permalinks.html)), Avalon now also allows preexisting PURLs or Handles to be entered for any object and its sub parts. This is done on the Resource Description (for the item as a whole) and Manage File(s) (for an item's sub parts) Item Edit pages. Tooltips have been added to these pages to assist with this feature.
+In addition to automatically generating Permalinks for an Avalon object ([if configured to do so](Permalinks)), Avalon now also allows preexisting PURLs or Handles to be entered for any object and its sub parts. This is done on the Resource Description (for the item as a whole) and Manage File(s) (for an item's sub parts) Item Edit pages. Tooltips have been added to these pages to assist with this feature.
 
 ## Use Skip Transcoding for files attached from the dropbox.
 

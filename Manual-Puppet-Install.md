@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Manual-Puppet-Install.html
+permalink: Manual-Puppet-Install
 summary:
 ---
 
@@ -140,7 +140,7 @@ This documentation is for Release 5.x. For documentation on previous releases, p
 
 ## Ports
 
-The Avalon Media System requires several ports to be open to client browsers. The [Vagrant Install](/doc/en/lb2/Vagrant-Virtual-Machine-Image-Installation-Instructions-VirtualBox-only-.html) handles all the port forwarding for local access automatically, but the manual install will require attention to make sure the required ports are open and accessible. [Here](/doc/en/lb2/Manual-Installation-Instructions.html#ManualInstallationInstructions-iptables) are the manual instructions.
+The Avalon Media System requires several ports to be open to client browsers. The [Vagrant Install](Vagrant-Virtual-Machine-Image-Installation-Instructions-VirtualBox-only-.html) handles all the port forwarding for local access automatically, but the manual install will require attention to make sure the required ports are open and accessible. [Here](/doc/en/lb2/Manual-Installation-Instructions#ManualInstallationInstructions-iptables) are the manual instructions.
 
 <table>
   <tbody>
@@ -180,6 +180,6 @@ The Avalon Media System requires several ports to be open to client browsers. Th
 ## Using the System
 
 *   You can find specific information about using the system in the [Collection Manager's Guide](https://wiki.dlib.indiana.edu/display/VarVideo/Collection+Manager%27s+Guide#CollectionManagersGuide). 
-*   [Configure additional features](/doc/en/lb2/Technical-Documentation.html#TechnicalDocumentation-ConfiguringAvalon)
-*   [Install sample content](/doc/en/lb2/Install-Sample-Content-Via-Command-Line.html)
+*   [Configure additional features](Technical-Documentation#TechnicalDocumentation-ConfiguringAvalon)
+*   [Install sample content](Install-Sample-Content-Via-Command-Line)
 *   [Known Issues](https://wiki.dlib.indiana.edu/display/VarVideo/Known+Issues) - a list of bugs, workarounds, and cautions

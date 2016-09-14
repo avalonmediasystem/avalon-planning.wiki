@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Master-File-Management.html
+permalink: Master-File-Management
 summary:
 ---
 

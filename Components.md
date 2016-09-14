@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Components.html
+permalink: Components
 summary:
 ---
 
@@ -29,7 +29,7 @@ summary:
 
 ### CAS
 
-CAS (Central Authentication Service) is a single-sign on service that is run at IU and other institutions.  Indiana's implementation of Avalon currently uses CAS for login.  Notes on can be found at [CAS implementation notes](/doc/en/lb2/CAS-implementation-notes.html)
+CAS (Central Authentication Service) is a single-sign on service that is run at IU and other institutions.  Indiana's implementation of Avalon currently uses CAS for login.  Notes on can be found at [CAS implementation notes](CAS-implementation-notes)
 
 # Matterhorn modules
 
@@ -41,7 +41,7 @@ Matterhorn is used to process media files sent from Avalon. Processed files can 
 
 Files are sent to different workflows depending on their types. For example, video is sent to the workflow defined in` felix/etc/workflows/Avalon.xml`. This file contains operations that will be applied to a video file, including encoding, generating thumbnails, extracting audio and distributing.
 
-[More information](/doc/en/lb2/Matterhorn-processing-pipeline.html)
+[More information](Matterhorn-processing-pipeline)
 
 ## Avalon distributing module
 
@@ -57,7 +57,7 @@ Rubyhorn is a ruby gem that wraps Matterhorn's web services.  Rubyhorn is used 
 
 * * *
 
-[MediaElement.js](/doc/en/lb2/MediaElement.js-player.html) replaces the Engage player in R2 of the Avalon platform. 
+[MediaElement.js](MediaElement.js-player) replaces the Engage player in R2 of the Avalon platform. 
 
 # Streaming servers
 

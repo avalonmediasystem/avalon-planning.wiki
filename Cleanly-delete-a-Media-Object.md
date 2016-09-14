@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Cleanly-delete-a-Media-Object.html
+permalink: Cleanly-delete-a-Media-Object
 summary:
 ---
 

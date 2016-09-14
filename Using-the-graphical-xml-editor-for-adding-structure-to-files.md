@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Using-the-graphical-xml-editor-for-adding-structure-to-files.html
+permalink: Using-the-graphical-xml-editor-for-adding-structure-to-files
 summary:
 ---
 

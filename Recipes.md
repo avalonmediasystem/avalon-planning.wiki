@@ -5,12 +5,12 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Recipes.html
+permalink: Recipes
 summary:
 ---
 
 HOWTOs and Examples
 
-[Reprocess an already ingested item](/doc/en/lb2/Reprocess-an-already-ingested-file.html)
+[Reprocess an already ingested item](Reprocess-an-already-ingested-file)
 
-[Using a single value for LTI course context_id, name, and label (VOV-2993)](/doc/en/lb2/Using-a-single-value-for-LTI-course-context-id-name-and-label-VOV-2993-.html)
+[Using a single value for LTI course context_id, name, and label (VOV-2993)](Using-a-single-value-for-LTI-course-context-id-name-and-label-VOV-2993-)

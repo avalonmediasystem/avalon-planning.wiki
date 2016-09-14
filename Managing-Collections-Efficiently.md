@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Managing-Collections-Efficiently.html
+permalink: Managing-Collections-Efficiently
 summary:
 ---
 
@@ -30,7 +30,7 @@ Group membership can be modified over time. To remove access entirely, you can e
 
 **Scenario 2: Granting access for a class roster. (New in Avalon 3.0)**
 
-Before Avalon 3.0, providing access to a course roster requires creating a group containing the users on the class roster and granting access to that group (see scenario 1, above). With Avalon 3.0, it is not necessary for Avalon to track who is on a roster. See the [LTI configuration documentation](/doc/en/lb2/Avalon-LTI-tool.html) to learn how a course management system can be configured to provide authenticated access to Avalon. Once that access is set up, all that is necessary in Avalon is to associate the course ID with the items of interest. This can be done by editing each item. But if those items are not yet in Avalon, you can save a lot of time but following the steps below.
+Before Avalon 3.0, providing access to a course roster requires creating a group containing the users on the class roster and granting access to that group (see scenario 1, above). With Avalon 3.0, it is not necessary for Avalon to track who is on a roster. See the [LTI configuration documentation](Avalon-LTI-tool) to learn how a course management system can be configured to provide authenticated access to Avalon. Once that access is set up, all that is necessary in Avalon is to associate the course ID with the items of interest. This can be done by editing each item. But if those items are not yet in Avalon, you can save a lot of time but following the steps below.
 
 1.  Find out the course ID by asking your Avalon administrator.
 2.  Set the collection-level access default to permit access for that _class_.

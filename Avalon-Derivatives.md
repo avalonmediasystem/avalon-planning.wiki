@@ -5,11 +5,11 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Avalon-Derivatives.html
+permalink: Avalon-Derivatives
 summary:
 ---
 
-Avalon creates multiple derivatives for each file during the transcoding process. The default configuration settings for each media type are given below. These defaults can be [re-configured in the Matterhorn configuration files](/doc/en/lb2/Configuration-Files.html).
+Avalon creates multiple derivatives for each file during the transcoding process. The default configuration settings for each media type are given below. These defaults can be [re-configured in the Matterhorn configuration files](Configuration-Files).
 
 **Audio**
 

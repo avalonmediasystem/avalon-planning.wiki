@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Metadata-standards.html
+permalink: Metadata-standards
 summary:
 ---
 
@@ -227,7 +227,7 @@ PBCore elements identified as "optional" in the table below may be used when it 
 
 #### Descriptive Metadata - MODS
 
-Based on the [decisions made at the September F2F meeting](/doc/en/lb2/Metadata-Decision-for-R1.html), MODS will be used for descriptive metadata for R1.
+Based on the [decisions made at the September F2F meeting](Metadata-Decision-for-R1), MODS will be used for descriptive metadata for R1.
 
 [Prototype_MODS.xml](attachments/511781665/513901126.xml)
 

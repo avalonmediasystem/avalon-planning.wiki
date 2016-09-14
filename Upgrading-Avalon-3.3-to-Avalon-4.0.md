@@ -5,7 +5,7 @@ layout: page
 keywords: LoopBack
 tags:
 sidebar: lb2_sidebar
-permalink: /doc/en/lb2/Upgrading-Avalon-3.3-to-Avalon-4.0.html
+permalink: Upgrading-Avalon-3.3-to-Avalon-4.0
 summary:
 ---
 
@@ -30,11 +30,11 @@ streaming:
     http_base: http://localhost/streams
 ```
 
-See [What's New in Avalon 4.0](/doc/en/lb2/What-s-New-in-Avalon-4.0.html) for more details.
+See [What's New in Avalon 4.0](What-s-New-in-Avalon-4.0) for more details.
 
 ## Instructions
 
-The following instructions will work for any Avalon 3.3 installation that used Puppet as its source. This includes the [portable VM Image Installation](/doc/en/lb2/VM-Image-Installation-Instructions-portable-.html), the [Vagrant Virtual Machine Installation](/doc/en/lb2/Vagrant-Virtual-Machine-Image-Installation-Instructions-VirtualBox-only-.html), and the [Manual Puppet Install](/doc/en/lb2/Manual-Puppet-Install.html).
+The following instructions will work for any Avalon 3.3 installation that used Puppet as its source. This includes the [portable VM Image Installation](VM-Image-Installation-Instructions-portable-.html), the [Vagrant Virtual Machine Installation](/doc/en/lb2/Vagrant-Virtual-Machine-Image-Installation-Instructions-VirtualBox-only-.html), and the [Manual Puppet Install](/doc/en/lb2/Manual-Puppet-Install).
 
 Upgrading is fairly simple, and must be run as the root user from a bash prompt on the Avalon system. The process for this depends on which kind of installation you have.
 
@@ -42,9 +42,9 @@ Portable VM image:
 
 *   Open a terminal window from within the VM console, and type `su root` to become the root user. This will require the root password you provided the first time the system was booted.
 *   Vagrant virtual machine:  
-    From within the original installer directory (from step 4 of the [Vagrant Virtual Machine Image Installation Instructions](/doc/en/lb2/Vagrant-Virtual-Machine-Image-Installation-Instructions-VirtualBox-only-.html)), type `vagrant ssh` to log in as the vagrant user, then type `sudo -i` to become the root user.
+    From within the original installer directory (from step 4 of the [Vagrant Virtual Machine Image Installation Instructions](Vagrant-Virtual-Machine-Image-Installation-Instructions-VirtualBox-only-)), type `vagrant ssh` to log in as the vagrant user, then type `sudo -i` to become the root user.
 *   Manual Puppet installed machine:  
-    Log in and become root as you did in steps 1 and 2 of the [Manual Puppet Install](/doc/en/lb2/Manual-Puppet-Install.html) instructions.
+    Log in and become root as you did in steps 1 and 2 of the [Manual Puppet Install](Manual-Puppet-Install) instructions.
 
 Once you have a root prompt, proceed with the upgrade as follows:
 
@@ -77,7 +77,7 @@ $ su - avalon -c "cd /var/www/avalon/current; RAILS_ENV='production' bundle exec
 
 ## Update config/controlled_vocabulary.yml
 
-Additional controlled vocabularies are required for Avalon 4\. Merge the new version of config/controlled_vocabulary.yml.example with your customizations in config/controlled_vocabulary.yml. See [Managing Controlled Vocabularies](/doc/en/lb2/Managing-Controlled-Vocabularies.html).
+Additional controlled vocabularies are required for Avalon 4\. Merge the new version of config/controlled_vocabulary.yml.example with your customizations in config/controlled_vocabulary.yml. See [Managing Controlled Vocabularies](Managing-Controlled-Vocabularies).
 
 **Upgrade Matterhorn**
 
@@ -125,12 +125,12 @@ $ service red5 start
 
 ## Restart Delayed Job
 
-See details here: [Restart Delayed Job](/doc/en/lb2/Restart-Delayed-Job.html)
+See details here: [Restart Delayed Job](Restart-Delayed-Job)
 
 ## Update AMS (if relevant)
 
-If you are using Adobe Media Server for your streaming server, see [Updating AMS for Avalon 4.0](/doc/en/lb2/Updating-AMS-for-Avalon-4.0.html).
+If you are using Adobe Media Server for your streaming server, see [Updating AMS for Avalon 4.0](Updating-AMS-for-Avalon-4.0).
 
 ## Sample Content  
 
-If you didn't load the sample content before, [try it out](/doc/en/lb2/Install-Sample-Content-Via-Command-Line.html) to test your avalon 4.0 upgrade.
+If you didn't load the sample content before, [try it out](Install-Sample-Content-Via-Command-Line) to test your avalon 4.0 upgrade.
